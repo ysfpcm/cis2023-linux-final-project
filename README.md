@@ -12,3 +12,11 @@ A small Bash project created and managed from the Linux command line.
 
 ## Author
 Marc Jean-Baptiste - CIS 2023 Linux
+
+## How it works
+The script uses a Bash for loop with brace expansion ({1..50})
+to generate the numbers 1 to 50 and prints each one with echo.
+
+## Changelog
+- v1.0 - Initial script and README.
+- v1.1 - Added How it works and Changelog sections.
