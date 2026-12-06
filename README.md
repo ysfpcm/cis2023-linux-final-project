@@ -16,6 +16,7 @@ Marc Jean-Baptiste - CIS 2023 Linux
 ## How it works
 The script uses a Bash for loop with brace expansion ({1..50})
 to generate the numbers 1 to 50 and prints each one with echo.
+If writing a number fails, the script stops and exits with a nonzero status.
 
 ## Changelog
 - v1.0 - Initial script and README.
