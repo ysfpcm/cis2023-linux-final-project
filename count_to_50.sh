@@ -4,5 +4,5 @@
 # Course: CIS 2023 - Linux, Final Project
 
 for i in {1..50}; do
-    echo "$i"
+    echo "$i" || exit 1
 done
