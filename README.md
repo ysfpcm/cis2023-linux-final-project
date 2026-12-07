@@ -10,6 +10,9 @@ A small Bash project created and managed from the Linux command line.
     chmod +x count_to_50.sh
     ./count_to_50.sh
 
+The script takes no arguments. If any are supplied, it prints usage to standard
+error and exits with status 2 instead of silently ignoring them.
+
 ## Author
 Marc Jean-Baptiste - CIS 2023 Linux
 
